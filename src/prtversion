@@ -8,7 +8,7 @@
 
 readonly API_URL=https://repology.org/api/v1/project
 readonly CURL_AGENT='camille at laserbat dot pw'
-readonly CURL_RATE=1/s
+readonly CURL_RATE=1/5s
 
 # ---
 # functions
